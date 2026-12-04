@@ -7,7 +7,6 @@ Scrapes the Macedonian SDA Hymnal website for a given song number and returns th
 The returned data includes the song number, title, verses, and refrain (if any).
 
 #### Params
-
 - **number** `songNumber`: - The number of the song to scrape.
 
 #### Return
